@@ -1,0 +1,5 @@
+{
+  "name": "rag-notes",
+  "text": "RAG stands for retrieval augmented generation. In this sample application, we split documents into small chunks, send each chunk to an embeddings API, store the returned vectors in Postgres using pgvector, and search the nearest chunks when a user asks a question. The final answer is generated from the retrieved context, not only from the model's memory. This is useful when we want answers to be grounded in our own documents."
+}
+
